@@ -1,9 +1,39 @@
-# EasySend
+# EasySend — Gửi chữ, ảnh, file giữa máy tính và điện thoại qua mã QR
 
-Gửi chữ, ảnh và file giữa máy tính và điện thoại qua mã QR, ngay trên trình duyệt.
-Send text, images and files between your computer and phone with a QR code, right in the browser.
+**EasySend là công cụ gửi chữ, ảnh và file hai chiều giữa máy tính và điện thoại.** Mở trang trên máy tính, quét mã QR bằng điện thoại để vào cùng một phòng, rồi gửi qua lại ngay lập tức — không cần tài khoản, không cần cài ứng dụng trên điện thoại, không cần cáp, không cần gửi qua Zalo hay thư điện tử.
 
-## Cách dùng / How to use
+**EasySend sends text, images and files both ways between your computer and your phone.** Open the page on your computer, scan the QR code with your phone to join the same room, and send things back and forth instantly — no account, no phone app, no cable, no emailing files to yourself.
+
+## Dùng thử ngay / Try it now
+
+👉 **https://www.enterfun.app/tools/easysend**
+
+Bản trên EnterFun dùng ngay trên trình duyệt, không cần cài đặt.
+The EnterFun version runs right in your browser — nothing to install.
+
+## Dung lượng tối đa / Maximum file size
+
+| | Tiếng Việt | English |
+|---|---|---|
+| **Bản trên EnterFun (dùng ngay)** | **Tối đa 20 MB mỗi file** | **Up to 20 MB per file** |
+| **Bản mã nguồn này (tự chạy)** | **Tối đa 100 MB mỗi file** | **Up to 100 MB per file** |
+| Chữ / đường link | Tối đa khoảng 200 KB mỗi lần gửi | Up to about 200 KB per message |
+| Ảnh | Gửi như file, theo giới hạn của từng bản ở trên | Sent as a file, within each version's limit above |
+
+File lớn hơn giới hạn sẽ bị từ chối. Đã kiểm tra thật trên EnterFun: file đúng 20 MB gửi và tải về nguyên vẹn.
+Files larger than the limit are rejected. Verified on EnterFun: a full 20 MB file uploads and downloads intact.
+
+## EasySend làm được gì / What it does
+
+- 📝 Gửi chữ và đường link, bấm một nút để chép lại — Text & links with one-tap copy
+- 🖼️ Dán ảnh từ bộ nhớ tạm (Ctrl+V) — Paste images from the clipboard
+- 📁 Kéo thả file, tối đa **100 MB mỗi file** — Drag & drop files, up to **100 MB each**
+- 🔢 Mã phòng 6 số + mã QR để điện thoại vào phòng — 6-digit room code + QR code to join
+- 🔄 Gửi hai chiều, hiện ngay lập tức — Both ways, instantly
+- 🌐 Song ngữ Tiếng Việt / English — Bilingual Vietnamese / English
+- 🚫 Không tài khoản, không cài ứng dụng trên điện thoại — No account, no phone app needed
+
+## Cách tự chạy bản mã nguồn này / Run this version yourself
 
 Yêu cầu: [Node.js](https://nodejs.org) 18 trở lên. Không cần cài thêm thư viện nào.
 Requires Node.js 18+. No dependencies to install.
@@ -22,25 +52,20 @@ node server.js
 
 Đổi cổng / Change port: `PORT=9000 node server.js`
 
-## Tính năng / Features
-
-- Gửi chữ và đường link, bấm một nút để chép lại / Text & links with one-tap copy
-- Dán ảnh từ bộ nhớ tạm (Ctrl+V) / Paste images from clipboard
-- Kéo thả file, tối đa 100 MB mỗi file / Drag & drop files, up to 100 MB each
-- Mã phòng 6 số + mã QR / 6-digit room code + QR code
-- Song ngữ Tiếng Việt / English
-- Không tài khoản, không cài ứng dụng trên điện thoại / No account, no phone app needed
-
 ## Riêng tư / Privacy
 
-- Chạy hoàn toàn trong mạng nhà bạn; dữ liệu không đi qua máy chủ bên ngoài.
+- Bản tự chạy hoạt động hoàn toàn trong mạng nhà bạn; dữ liệu không đi qua máy chủ bên ngoài.
 - File chỉ giữ trong bộ nhớ máy tính, phòng tự xóa sau 24 giờ, tắt chương trình là mất hết.
 - Ai có mã phòng và cùng mạng Wi-Fi đều vào được phòng — đừng chia sẻ mã cho người lạ.
 
-- Runs entirely on your home network; data never leaves it.
+- The self-hosted version runs entirely on your home network; data never leaves it.
 - Files live in memory only; rooms auto-delete after 24 hours and vanish when the program stops.
 - Anyone with the room code on the same Wi-Fi can join — do not share the code with strangers.
 
+## Tác giả / Author
+
+Lê Trung Dũng — [EnterFun](https://www.enterfun.app) · [GitHub @letrungdung224](https://github.com/letrungdung224)
+
 ## Giấy phép / License
 
-MIT — xem [LICENSE](LICENSE).
+MIT — xem [LICENSE](LICENSE). / MIT — see [LICENSE](LICENSE).

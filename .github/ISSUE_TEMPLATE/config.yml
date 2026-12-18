@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: EnterFun — công cụ dùng ngay / browser tools
+    url: https://www.enterfun.app
+    about: Dùng thử các công cụ của tác giả trên trình duyệt. / Try the author's tools in your browser.
+  - name: GitHub của tác giả / Author on GitHub
+    url: https://github.com/letrungdung224
+    about: Các kho mã khác của Lê Trung Dũng. / Other repositories by Lê Trung Dũng.

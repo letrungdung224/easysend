@@ -1,0 +1,22 @@
+name: Đề xuất / Feature request
+description: Đề xuất cải tiến hoặc nội dung mới / Suggest an improvement or new content
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Vấn đề bạn gặp / The problem
+      description: Bạn đang cố làm gì và vướng ở đâu? / What are you trying to do, and where do you get stuck?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Đề xuất của bạn / Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: alt
+    attributes:
+      label: Cách khác bạn đã thử / Alternatives you tried

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" font-family="Segoe UI, Arial, sans-serif"><rect width="960" height="300" rx="18" fill="#042f2e"/>
+<rect x="70" y="70" width="280" height="180" rx="14" fill="#0f766e"/><rect x="92" y="92" width="236" height="116" rx="8" fill="#ecfdf5"/><text x="210" y="142" font-size="24" font-weight="700" fill="#065f46" text-anchor="middle">Computer</text><text x="210" y="176" font-size="17" fill="#065f46" text-anchor="middle">open EasySend · QR room</text>
+<rect x="650" y="46" width="150" height="230" rx="22" fill="#0f766e"/><rect x="668" y="74" width="114" height="150" rx="8" fill="#ecfdf5"/><text x="725" y="140" font-size="21" font-weight="700" fill="#065f46" text-anchor="middle">Phone</text><text x="725" y="170" font-size="15" fill="#065f46" text-anchor="middle">scan QR</text>
+<line x1="380" y1="130" x2="620" y2="130" stroke="#a3e635" stroke-width="4" stroke-dasharray="10 8"/>
+<line x1="620" y1="190" x2="380" y2="190" stroke="#5eead4" stroke-width="4" stroke-dasharray="10 8"/>
+<circle r="13" fill="#facc15"><animateMotion dur="3s" repeatCount="indefinite" path="M380 130 H620"/></circle>
+<circle r="13" fill="#ffffff"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M620 190 H380"/></circle>
+<text x="500" y="108" font-size="18" fill="#ffffff" text-anchor="middle">text · images · files</text>
+<text x="500" y="240" font-size="18" fill="#ccfbf1" text-anchor="middle">two ways, instantly — no account, no app</text></svg>

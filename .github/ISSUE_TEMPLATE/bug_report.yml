@@ -1,0 +1,31 @@
+name: Báo lỗi / Bug report
+description: Báo lỗi để sửa nhanh hơn / Report a bug so it can be fixed faster
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Chuyện gì xảy ra? / What happened?
+      description: Mô tả ngắn gọn, kèm điều bạn mong đợi. / Briefly describe it and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước lặp lại lỗi / Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Môi trường / Environment
+      description: Trình duyệt, hệ điều hành, điện thoại/máy tính, phiên bản nếu biết. / Browser, OS, device, version if known.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Thông tin thêm / Anything else
+      description: Ảnh chụp màn hình hoặc nhật ký lỗi (đừng đính kèm giấy tờ/dữ liệu cá nhân thật). / Screenshots or logs (never attach real personal documents or data).

@@ -1,4 +1,13 @@
+![EasySend — gửi chữ, ảnh, file giữa máy tính và điện thoại qua mã QR](assets/cover.svg)
+
+![License](https://img.shields.io/badge/license-MIT-blue) ![GitHub stars](https://img.shields.io/github/stars/letrungdung224/easysend?style=flat) ![Author](https://img.shields.io/badge/author-L%C3%AA%20Trung%20D%C5%A9ng-teal)
+
+[EnterFun — www.enterfun.app](https://www.enterfun.app) · [GitHub @letrungdung224](https://github.com/letrungdung224) · [Báo lỗi / Report a bug](https://github.com/letrungdung224/easysend/issues/new/choose) · [Đóng góp / Contributing](CONTRIBUTING.md)
+
 # EasySend — Gửi chữ, ảnh, file giữa máy tính và điện thoại qua mã QR
+
+
+![EasySend hoạt động thế nào / How EasySend works](assets/demo.svg)
 
 **EasySend là công cụ gửi chữ, ảnh và file hai chiều giữa máy tính và điện thoại.** Mở trang trên máy tính, quét mã QR bằng điện thoại để vào cùng một phòng, rồi gửi qua lại ngay lập tức — không cần tài khoản, không cần cài ứng dụng trên điện thoại, không cần cáp, không cần gửi qua Zalo hay thư điện tử.
 
@@ -69,3 +78,14 @@ Lê Trung Dũng — [EnterFun](https://www.enterfun.app) · [GitHub @letrungdung
 ## Giấy phép / License
 
 MIT — xem [LICENSE](LICENSE). / MIT — see [LICENSE](LICENSE).
+
+---
+
+## Dự án khác của Lê Trung Dũng / More by Lê Trung Dũng
+
+- [AI Engineering 30 Days](https://github.com/letrungdung224/ai-engineering-30-days) — lộ trình 30 ngày, 20 giai đoạn, 523 bài khung về AI Agent, MCP, kiểm định và triển khai. / A 30-day roadmap, 20 phases, 523 lesson outlines on AI agents, MCP, evaluation and deployment.
+- [Chuẩn Bộ Công Thương cho website](https://github.com/letrungdung224/bo-cong-thuong-website) — quy trình, 8 mẫu chính sách và mã kiểm tra hồ sơ online.gov.vn (bản cơ bản miễn phí). / Workflow, 8 policy templates and checker scripts for online.gov.vn filings (free basic edition).
+- [EasySend](https://github.com/letrungdung224/easysend) — gửi chữ, ảnh, file giữa máy tính và điện thoại qua mã QR. / Send text, images and files between computer and phone via QR.
+- [VietQR Generator](https://github.com/letrungdung224/vietqr-generator) · [Bỏ dấu tiếng Việt & tạo slug](https://github.com/letrungdung224/bo-dau-tieng-viet) · [Đọc số thành chữ](https://github.com/letrungdung224/doc-so-thanh-chu)
+- Công cụ dùng ngay trên trình duyệt / Browser tools you can use right away: [EnterFun — www.enterfun.app](https://www.enterfun.app)
+- GitHub: [@letrungdung224](https://github.com/letrungdung224)
